@@ -1,0 +1,15 @@
+OrderID,Category,Region,Sales
+1,Electronics,North,1200.0
+2,Furniture,South,2500.0
+3,Clothing,East,800.0
+4,Electronics,West,1500.0
+5,Furniture,North,2200.0
+6,Clothing,South,900.0
+7,Electronics,East,1800.0
+8,Furniture,West,2400.0
+9,Clothing,North,
+10,,South,1100.0
+2,Furniture,South,2500.0
+11,Electronics,North,1600.0
+12,Furniture,South,25000.0
+13,Clothing,West,950.0
